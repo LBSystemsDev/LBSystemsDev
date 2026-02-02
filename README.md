@@ -1,84 +1,82 @@
 <div align="center">
 
-# 👋 Hola, soy Laureano  
-### QA Junior | IT Support | Automation Enthusiast  
+# 👋 Hi, I'm Laureano  
+### QA Junior | IT Support | Automation (Basic)
 
-🔎 Testing funcional · Automatización básica · Soporte IT  
-🐍 Python · 🧪 QA Manual · ⚙️ Herramientas de testing
+🔎 Functional Testing · Manual QA · Basic Automation  
+🐍 Python · 🧪 QA · ⚙️ Testing Tools
 
 </div>
 
 ---
 
-## 🧠 Sobre mí
-Soy un perfil **QA Junior con base en IT**, enfocado en testing manual, automatización básica y soporte técnico.  
-Me interesa asegurar la **calidad del software**, detectar errores a tiempo y colaborar con equipos de desarrollo usando buenas prácticas.
+## 🇪🇸 Sobre mí
+Soy **QA Junior con base en IT**, enfocado en testing manual, automatización básica y soporte técnico.  
+Trabajo con pruebas funcionales, validación de flujos y reporte de bugs utilizando herramientas estándar de la industria.
 
-Tengo experiencia inicial trabajando con APIs, bases de datos y herramientas usadas en entornos reales de QA.
+---
+
+## 🇺🇸 About Me
+I am a **Junior QA with an IT background**, focused on manual testing, basic automation, and IT support.  
+I work on functional testing, flow validation, and bug reporting using standard QA tools.
 
 ---
 
 ## 🧪 QA & Testing
-- Diseño y ejecución de **casos de prueba**
-- **Testing funcional** (web y APIs)
-- Smoke / Sanity / Regression testing
-- Reporte y seguimiento de bugs
-- Validación de flujos, formularios y reglas de negocio
-- Pruebas básicas de usabilidad
+- Test case design and execution  
+- Functional testing (web & APIs)  
+- Smoke / Sanity / Regression testing  
+- Bug reporting and tracking  
+- Basic usability testing  
 
 ---
 
-## ⚙️ Automatización (nivel junior)
-- Automatización básica con **Python**
-- Selenium (fundamentos)
-- Pruebas simples de flujos
-- Validación de respuestas y comportamientos
-- Uso de scripts para apoyo al testing manual
+## ⚙️ Automation (Basic)
+- Basic automation with **Python**
+- Selenium fundamentals
+- Simple flow automation
+- Script-based validation
 
 ---
 
-## 🛠️ Herramientas & Tecnologías
+## 🛠️ Tools & Technologies
 
-### QA / Gestión
+### QA / Management
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-026AA7?style=for-the-badge&logo=trello&logoColor=white)
 
-### Desarrollo & Automation
+### Development
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
-### Bases de Datos
-![MySQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### Databases
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### Infra / Otros
+### Infrastructure
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
 
 ---
 
-## 🖥️ IT Support (base)
-- Soporte técnico nivel básico/intermedio
-- Diagnóstico de errores de software
-- Configuración de entornos
-- Gestión básica de redes
-- Resolución de incidencias comunes
-- Documentación técnica simple
+## 🖥️ IT Support
+- Basic technical support
+- Software troubleshooting
+- Environment setup
+- Basic networking knowledge
 
 ---
 
-## 🎯 Objetivo
-Seguir creciendo como **QA Analyst**, afianzando automatización y buenas prácticas, y aportar valor en equipos de desarrollo con foco en calidad y estabilidad.
+## 🎯 Goal
+Continue growing as a **QA Analyst**, strengthening automation skills and contributing to quality-driven development teams.
 
 ---
 
 <div align="center">
 
-📫 **Contacto**  
-LinkedIn: https://linkedin.com/in/laureano-barrios  
+📫 **Contact**  
+LinkedIn: https://linkedin.com/in/laureano-barrios 
 Email: barrioslaureano03@email.com  
 
 <img src="https://komarev.com/ghpvc/?username=LBSystemsDev&color=blue" />
