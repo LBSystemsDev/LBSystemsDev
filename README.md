@@ -78,8 +78,8 @@ Seguir creciendo como **QA Analyst**, afianzando automatización y buenas práct
 <div align="center">
 
 📫 **Contacto**  
-LinkedIn: https://linkedin.com/in/tu-linkedin  
-Email: tuemail@email.com  
+LinkedIn: https://linkedin.com/in/laureano-barrios  
+Email: barrioslaureano03@email.com  
 
 <img src="https://komarev.com/ghpvc/?username=LBSystemsDev&color=blue" />
 
